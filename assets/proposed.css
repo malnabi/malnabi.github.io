@@ -1,0 +1,25 @@
+
+@font-face{font-family:PeaceArabic;src:url('/assets/NotoSansArabic-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:PeaceArabic;src:url('/assets/NotoSansArabic-Bold.ttf') format('truetype');font-weight:600 800;font-display:swap}
+@font-face{font-family:PeaceArabicReading;src:url('/assets/NotoNaskhArabic-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:PeaceArabicReading;src:url('/assets/NotoNaskhArabic-Bold.ttf') format('truetype');font-weight:600 800;font-display:swap}
+.brand .original-mark{width:50px;height:50px;display:block;flex:none;background:url('/assets/original-logo.jpg') center top / 174% auto no-repeat;border-radius:50%;border:1px solid #d9e0d7}
+header{padding-block:16px}
+.pagehead{padding-top:38px;padding-bottom:18px}
+.article{padding-top:24px}
+.articleheader{margin:22px auto 26px}
+.articlebody .prose,.articlebody.prose,.articlebody{font-size:1.22rem;line-height:1.85}
+.card{display:flex;flex-direction:column;box-shadow:0 5px 18px #20363108;border-radius:8px}
+.cardcopy{display:flex;flex-direction:column;flex:1}
+.card .read{margin-top:auto;padding-top:15px}
+.card p{margin-bottom:12px}
+html[lang=ar]{font-family:PeaceArabic,Arial,sans-serif}
+html[lang=ar] h1,html[lang=ar] h2{font-family:PeaceArabic,Arial,sans-serif;font-weight:600;line-height:1.5}
+html[lang=ar] .hero h1{font-weight:400;line-height:1.5;font-size:clamp(2.65rem,5.4vw,5rem)}
+html[lang=ar] .prose,html[lang=ar] .articlebody{font-family:PeaceArabicReading,Arial,sans-serif;line-height:1.95;font-size:1.4rem}
+html[lang=ar] .card h2{font-size:1.45rem;line-height:1.65}
+html[lang=ar] .card p{font-family:PeaceArabicReading,Arial,sans-serif;font-size:1.18rem;line-height:1.7}
+html[lang=ar] button,html[lang=ar] .button{font-family:PeaceArabic,Arial,sans-serif}
+html[lang=ar] .brand{font-family:system-ui,sans-serif}
+html[lang=ar] header nav{font-size:.82rem}
+@media(max-width:610px){.brand .original-mark{width:36px;height:36px}.pagehead{padding-top:25px;padding-bottom:12px}.articlebody{font-size:1.13rem}html[lang=ar] .articlebody,html[lang=ar] .prose{font-size:1.3rem}html[lang=ar] .hero h1{font-size:2.55rem}}
